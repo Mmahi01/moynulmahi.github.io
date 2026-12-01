@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moynul Islam Mahi | Machine Learning & Data Management Engineer</title>
+<meta name="description" content="Portfolio of Moynul Islam Mahi, CSE student at AIUB working on machine learning, NLP and databases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mist:#eef1f6; --white:#fbfcfe; --ink:#0e1b33; --text:#2a3650; --muted:#65708a;
+  --line:#cfd6e3; --heat:#ff6b35;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--mist);color:var(--text);font:400 17px/1.65 "Hanken Grotesk",system-ui,sans-serif}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--heat);text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--heat);outline-offset:3px}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;color:var(--ink);margin:0;font-weight:400}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;font-size:15px}
+nav .mark{font:600 20px "Newsreader",serif;color:var(--ink);text-decoration:none}
+nav div{display:flex;gap:24px}
+nav div a{text-decoration:none;font-weight:500}
+nav div a:hover{text-decoration:underline;text-decoration-color:var(--heat)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:36px 0 84px}
+.hero h1{font-size:clamp(52px,8.5vw,104px);line-height:.92;letter-spacing:-.025em;font-weight:400}
+.hero h1 span{display:block;font-style:italic;padding-left:.7em}
+.role{margin:26px 0 0;font-size:19px;font-weight:600;color:var(--ink)}
+.intro{max-width:48ch;margin:12px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 22px;border-radius:6px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.primary{background:var(--ink);color:var(--white)}
+.btn:hover{background:var(--heat);border-color:var(--heat);color:var(--ink)}
+
+/* figure: ViT patch attention over the portrait */
+figure{margin:0}
+.frame{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#1c2f55,#0e1b33);
+  box-shadow:0 18px 40px -20px rgba(14,27,51,.55);touch-action:pan-y;cursor:crosshair}
+.frame .initials{position:absolute;inset:0;display:grid;place-items:center;font:italic 400 96px "Newsreader",serif;color:rgba(255,255,255,.85)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.patches{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(8,1fr)}
+.patches i{box-shadow:inset 0 0 0 .5px rgba(255,255,255,.38);transition:background-color .18s ease;mix-blend-mode:normal}
+figcaption{margin-top:12px;font-size:13.5px;color:var(--muted);line-height:1.5}
+figcaption b{color:var(--ink);font-weight:600}
+
+/* research */
+.paper{background:var(--ink);color:#dbe3f2;border-radius:10px;padding:48px;margin-bottom:96px;display:grid;grid-template-columns:1.25fr 1fr;gap:40px}
+.paper .venue{margin:0 0 12px;color:var(--heat);font-weight:600;font-size:15px}
+.paper h2{color:#fff;font-size:clamp(30px,4.2vw,46px);line-height:1.08}
+.paper p{margin:0 0 14px}
+.paper ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.paper li{border:1px solid #4a5b80;border-radius:999px;padding:3px 14px;font-size:14px}
+
+/* editorial rows */
+.row{display:grid;grid-template-columns:190px 1fr;gap:40px;padding:0 0 72px}
+.row>h2{font-size:34px;line-height:1.1}
+.item{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid var(--line)}
+.item:last-of-type{border:0;margin:0;padding:0}
+.item h3{font-size:25px;margin-bottom:4px}
+.item p{margin:0;max-width:62ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.two h3{font-size:22px;margin-bottom:6px}
+.two ul{margin:0 0 22px;padding-left:20px}
+.two li{margin:3px 0}
+.two p{margin:0 0 14px}
+
+footer{border-top:1.5px solid var(--ink);padding:26px 0 52px;color:var(--muted);font-size:15px}
+footer a{font-weight:600}
+
+@media (max-width:780px){
+  .hero,.paper,.row,.two{grid-template-columns:1fr}
+  .hero{gap:36px;padding-bottom:60px}
+  .row{gap:16px;padding-bottom:56px}
+  .paper{padding:30px 24px;margin-bottom:64px}
+  .two{gap:6px}
+  nav div{gap:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="mark" href="#top">MIM</a>
+    <div><a href="#research">Research</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <h1>Moynul <span>Islam Mahi</span></h1>
+      <p class="role">Machine learning and data management engineer</p>
+      <p class="intro">I’m a Computer Science and Engineering student at AIUB looking for an internship in AI and software engineering. I work on machine learning, NLP and SQL databases, and I like building tools that hold up outside the lab.</p>
+      <div class="links">
+        <a class="btn primary" href="mailto:moynul.i.mahi@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Mmahi01">GitHub</a>
+        <a class="btn" href="Moynul_Islam_Mahi_CV.pdf">Download CV</a>
+      </div>
+    </div>
+
+    <figure>
+      <div class="frame" id="frame">
+        <span class="initials" aria-hidden="true">MM</span>
+        <!-- PUT YOUR PHOTO IN THE REPO AS photo.jpg (portrait, face centred, about 4:5) -->
+        <img src="photo.jpg" alt="Portrait of Moynul Islam Mahi" onerror="this.remove()">
+        <div class="patches" id="patches" aria-hidden="true"></div>
+      </div>
+      <figcaption><b>Fig. 1.</b> Patch attention over the author, as a vision transformer might see it. Move your cursor to shift its focus.</figcaption>
+    </figure>
+  </header>
+
+  <main>
+    <section id="research" class="paper" aria-labelledby="research-h">
+      <div>
+        <p class="venue">Co-authored and presented at IEEE SPICECON</p>
+        <h2 id="research-h">Adaptive Multi-View Transformer for Banknote Detection</h2>
+      </div>
+      <div>
+        <p>How well does banknote detection hold up in real conditions? This work tests it against:</p>
+        <ul><li>Lighting</li><li>Camera differences</li><li>Backgrounds</li><li>Folds</li><li>Blur</li><li>Partial images</li><li>Compression</li></ul>
+      </div>
+    </section>
+
+    <section id="projects" class="row" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <div>
+        <article class="item"><h3>Job Portal Web Application</h3><p>An MVC-style PHP and MySQL app with authentication, session and cookie handling, validation, and AJAX/JSON interactions.</p></article>
+        <article class="item"><h3>Online Course Management System</h3><p>A desktop app with separate Admin, Instructor and Student roles.</p></article>
+        <article class="item"><h3>PawConnect Dhaka</h3><p>An animal welfare platform connecting pet owners, rescuers and animal lovers. I wrote the Product Requirements Document and the Software Requirements Specification that defined its scope.</p></article>
+        <article class="item"><h3>Aurora, a hotel management system</h3><p>An application for hotel operations, room management and guest services.</p></article>
+        <p style="margin-top:22px">More code on <a href="https://github.com/Mmahi01">github.com/Mmahi01</a>.</p>
+      </div>
+    </section>
+
+    <section id="about" class="row" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div class="two">
+        <div>
+          <h3>Languages</h3>
+          <ul><li>Python, Java, C++, C#</li><li>PHP, JavaScript, SQL</li></ul>
+          <h3>Skills and tools</h3>
+          <ul><li>Natural language processing and large language models</li><li>Database management (SQL, Oracle)</li><li>Git, VS Code, Notepad++</li></ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <p><strong>B.Sc. in Computer Science and Engineering</strong><br>American International University-Bangladesh, 2023 to 2027<br>GPA 3.6 / 4.0</p>
+          <p><strong>Higher Secondary Certificate</strong><br>Brahmanbaria Poura College, 2019 to 2021<br>GPA 5.0 / 5.0</p>
+          <h3>Recognition</h3>
+          <ul><li>Dean’s Award and merit-based scholarship, AIUB</li><li>Presented at IEEE SPICECON 2026</li><li>Participant, National Robotics Contest</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">Based in Dhaka, Bangladesh. Reach me at <a href="mailto:moynul.i.mahi@gmail.com">moynul.i.mahi@gmail.com</a> or on <a href="https://github.com/Mmahi01">GitHub</a>.</footer>
+</div>
+<script>
+(function(){
+  var COLS=6, ROWS=8, IDLE=[.5,.38];
+  var grid=document.getElementById('patches'), frame=document.getElementById('frame');
+  var cells=[];
+  for(var i=0;i<COLS*ROWS;i++){var c=document.createElement('i');grid.appendChild(c);cells.push(c);}
+  function paint(px,py){
+    cells.forEach(function(c,i){
+      var cx=((i%COLS)+.5)/COLS, cy=(Math.floor(i/COLS)+.5)/ROWS;
+      var d=(cx-px)*(cx-px)+(cy-py)*(cy-py)*.75;
+      var a=Math.exp(-d/.035)*.72;
+      c.style.backgroundColor='rgba(255,107,53,'+a.toFixed(2)+')';
+    });
+  }
+  paint(IDLE[0],IDLE[1]);
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  frame.addEventListener('pointermove',function(e){
+    var r=frame.getBoundingClientRect();
+    paint((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);
+  });
+  frame.addEventListener('pointerleave',function(){paint(IDLE[0],IDLE[1]);});
+})();
+</script>
+</body>
+</html>
